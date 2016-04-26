@@ -6,8 +6,8 @@
 
 ## FacebookPage (inherits from MapObject)
 - linkToFacebook: Link
-- likeStatistics: FacebookLikeStatistic (one FacebookPage has many FacebookLikeStatistics)
-- events: Event (many FacebookPages have many Events)
+- likeStatistics: _FacebookLikeStatistic_ (one FacebookPage has many FacebookLikeStatistics)
+- events: _Event_ (many FacebookPages have many Events)
  
 ## FacebookLikeStatistic
 - date: Date

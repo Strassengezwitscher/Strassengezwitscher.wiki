@@ -5,3 +5,16 @@ Welcome to the Strassengezwitscher wiki!
 ## Style Guides
 - [Python](https://www.python.org/dev/peps/pep-0008/)
 - JavaScript
+
+## Don't be afraid of apps
+In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):
+
+To summarize it:
+- An app is a unit of reuse.
+- The functionality of an app should to able to describe in 1-2 short sentences.
+
+For example we have the following apps:
+- **mapobjects**: Handles approving user generated objects for the map
+- **map**: Graphical representation of map objects
+- **facebook**: Responsible for the connection to Facebook including like statistics, ...
+- **events**: Handles all events happening in real life

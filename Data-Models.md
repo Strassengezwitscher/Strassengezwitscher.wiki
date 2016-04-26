@@ -1,24 +1,26 @@
+**Bold means required**
+
 ## MapObject
-- name: String
-- active: Bool
-- locationLong: Double
-- locationLat: Double
+- **name**: String
+- **active**: Bool (default = false)
+- **locationLong**: Double
+- **locationLat**: Double
 
 ## FacebookPage (inherits from MapObject)
-- linkToFacebook: Link
+- **linkToFacebook**: Link
 - likeStatistics: _FacebookLikeStatistic_ (one FacebookPage has many FacebookLikeStatistics)
 - events: _Event_ (many FacebookPages have many Events)
  
 ## FacebookLikeStatistic
-- date: Date
-- likeCount: Unsigned Integer
+- **date**: Date
+- **likeCount**: Unsigned Integer
 
 ## Event (inherits from MapObject)
-- date: Date
+- **date**: Date
 - repetitionCycle: String
-- organizer: String
-- type: String
+- **organizer**: String
+- **type**: String
 - linkToEvent: Link
 - counterEvent: Bool
-- coverage: Bool
+- **coverage**: Bool
 (- detailPage: Link)

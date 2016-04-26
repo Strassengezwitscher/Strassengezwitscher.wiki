@@ -17,10 +17,10 @@
 
 ## Event (inherits from MapObject)
 - **date**: Date
-- repetitionCycle: String
+- repetitionCycle: String (default = unbekannter Rhythmus)
 - **organizer**: String
 - **type**: String
-- linkToEvent: Link
-- counterEvent: Bool
+- linkToEvent: Link (default = null)
+- counterEvent: Bool (default = false)
 - **coverage**: Bool
-(- detailPage: Link)
+- (detailPage: Link)

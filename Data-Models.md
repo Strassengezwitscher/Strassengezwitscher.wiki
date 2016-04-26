@@ -18,7 +18,7 @@
 - repetitionCycle: String
 - organizer: String
 - type: String
-- link: Link
+- linkToEvent: Link
 - counterEvent: Bool
 - coverage: Bool
 - detailPage: Link

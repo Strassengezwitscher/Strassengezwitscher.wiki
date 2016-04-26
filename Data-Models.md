@@ -21,4 +21,4 @@
 - linkToEvent: Link
 - counterEvent: Bool
 - coverage: Bool
-- detailPage: Link
+(- detailPage: Link)

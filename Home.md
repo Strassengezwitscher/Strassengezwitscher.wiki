@@ -11,9 +11,9 @@ In order to get a better understanding of Django apps, you should have a look at
 
 To summarize it:
 - An app is a unit of reuse.
-- The functionality of an app should to able to describe in 1-2 short sentences.
+- It should be possible to describe the functionality of an app in 1-2 short sentences.
 
-For example we have the following apps:
+For example, we have the following apps:
 - **mapobjects**: Handles approving user generated objects for the map
 - **map**: Graphical representation of map objects
 - **facebook**: Responsible for the connection to Facebook including like statistics, ...

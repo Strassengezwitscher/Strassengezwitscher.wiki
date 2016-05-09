@@ -9,8 +9,8 @@ Welcome to the Strassengezwitscher wiki!
 ## Ressourcen
 
 #### TypeScript
-[Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
-[Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+- [Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
+- [Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
 ## Don't be afraid of apps
 In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):

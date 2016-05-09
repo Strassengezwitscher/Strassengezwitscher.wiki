@@ -6,6 +6,12 @@ Welcome to the Strassengezwitscher wiki!
 - [Python](https://www.python.org/dev/peps/pep-0008/)
 - [TypeScript](https://github.com/excelmicro/typescript)
 
+## Ressourcen
+
+#### TypeScript
+[Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
+[Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
 ## Don't be afraid of apps
 In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):
 

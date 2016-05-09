@@ -4,7 +4,7 @@ Welcome to the Strassengezwitscher wiki!
 
 ## Style Guides
 - [Python](https://www.python.org/dev/peps/pep-0008/)
-- JavaScript
+- [TypeScript](https://github.com/excelmicro/typescript)
 
 ## Don't be afraid of apps
 In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):

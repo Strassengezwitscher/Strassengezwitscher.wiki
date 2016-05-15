@@ -1,0 +1,85 @@
+# Workflow
+Install python dependencies.
+```
+pip install -r requirements.txt
+```
+
+Install node denpencies.
+```
+npm install
+```
+
+Initial compilation of TypeScript and Sass. Also copies static npm files.
+```
+gulp build
+```
+
+Start watcher for recompiling TypeScript and Sass on changes.
+```
+gulp watch
+```
+
+Start django server.
+```
+python strassengezwitscher/manage.py runserver
+```
+
+**Work work work**
+
+Lint your new code.
+```
+gulp lint
+```
+
+Commit your changes.
+
+# Project Structure
+These are the most important files and directories:
+```
+Strassengezwitscher
+├── frontend    // directory for Angular2.
+│   ├── main.ts    // main file of Angular2 that is loaded. Include your apps here.
+│   └── <...component.(ts|html)>   // controller and templates of Angular2 components.
+├── gulpfile.js    // define your gulp tasks here.
+├── package.json    // add your node dependencies here.
+├── requirements.txt    // add your python dependencies here.
+├── strassengezwitscher    // directory of django project.
+│   └── <django apps>
+├── tsconfig.json    // configuration for TypeScript translation.
+├── typings    // directory of additional type information for TypeScript.
+└── typings.json    // add your typing dependencies here.
+```
+
+# Angular
+We use [Angular2](http://learnangular2.com) and write our code in TypeScript.
+
+## Typings
+With [typings](https://github.com/typings/typings) you can add TypeScript definitions for common JavaScript libraries. They are necessary to make your TypeScript code work plain JavaScript libraries.
+
+* To search for definitions: `typings search [lib]`
+* To install and save to `typings.json`: `typings install [lib] --save`
+
+The definitions in `typings.json` will be automatically installed after `npm install`.
+
+## Templates in Angular2
+In Angular2 you have the option to either use `template` or `templateUrl` the set the template of a component. Since template tend to become more complex, we prefer the use of `templateUrl`. It's also better to have only one programming language in a file.
+In order to improve the loading of resources on the client side, the template is automatically embedded in the TypeScript file.
+
+# Django
+We use Django 1.9.
+
+## Don't be afraid of apps
+In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):
+
+To summarize it:
+- An app is a unit of reuse.
+- It should be possible to describe the functionality of an app in 1-2 short sentences.
+
+For example, we have the following apps:
+- **mapobjects**: Handles approving user generated objects for the map
+- **map**: Graphical representation of map objects
+- **facebook**: Responsible for the connection to Facebook including like statistics, ...
+- **events**: Handles all events happening in real life
+
+## Connecting Django and Angular
+It is still necessary to create a page in Django that provides the tag of your Angular component. See `index.html` of the map app in Django.

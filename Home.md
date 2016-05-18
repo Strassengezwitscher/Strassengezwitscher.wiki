@@ -10,6 +10,9 @@ Welcome to the Strassengezwitscher wiki!
 ## Ressourcen
 
 ### Angular
+- [5min Quickstart](https://angular.io/docs/ts/latest/quickstart.html)
+- [Tour of Heros](https://angular.io/docs/ts/latest/tutorial/)
+  - Currently uses deprecated routing. Read [here](https://angular.io/docs/ts/latest/guide/router.html) about the new routing.
 - [Learn Angular2](http://learnangular2.com)
 
 #### Bootstrap
@@ -23,4 +26,3 @@ Welcome to the Strassengezwitscher wiki!
 ### TypeScript
 - [Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
 - [Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
-

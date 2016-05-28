@@ -54,7 +54,7 @@ Strassengezwitscher
 We use [Angular2](http://learnangular2.com) and write our code in TypeScript.
 
 ## Typings
-With [typings](https://github.com/typings/typings) you can add TypeScript definitions for common JavaScript libraries. They are necessary to make your TypeScript code work plain JavaScript libraries.
+With [typings](https://github.com/typings/typings) you can add TypeScript definitions for common JavaScript libraries. They are necessary to make your TypeScript code work with plain JavaScript libraries.
 
 * To search for definitions: `typings search [lib]`
 * To install and save to `typings.json`: `typings install [lib] --save`
@@ -62,7 +62,7 @@ With [typings](https://github.com/typings/typings) you can add TypeScript defini
 The definitions in `typings.json` will be automatically installed after `npm install`.
 
 ## Templates in Angular2
-In Angular2 you have the option to either use `template` or `templateUrl` the set the template of a component. Since template tend to become more complex, we prefer the use of `templateUrl`. It's also better to have only one programming language in a file.
+In Angular2 you have the option to either use `template` or `templateUrl` the set the template of a component. Since templates tend to become more complex, we prefer the use of `templateUrl`. It's also better to have only one programming language in a file.
 In order to improve the loading of resources on the client side, the template is automatically embedded in the TypeScript file.
 
 # Django

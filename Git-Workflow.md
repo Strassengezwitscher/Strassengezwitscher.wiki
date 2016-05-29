@@ -20,7 +20,7 @@
 
     `git push origin issue-[ISSUE_NUMBER]/[DESCRIPTION_ISSUE]`
 
-1. Pull-Request stellen über Github und einem Teammitglied zuweisen
+1. Pull-Request stellen über Github, einem Teammitglied zuweisen und ISSUE_NUMBER in der Beschreibung für Crosslink erwähnen
 
 1. (Feedback zu Pull-Request einarbeiten)
 

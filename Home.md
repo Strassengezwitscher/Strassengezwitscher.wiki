@@ -2,6 +2,7 @@ Welcome to the Strassengezwitscher wiki!
 
 * [Developer Starter Guide](https://github.com/Strassengezwitscher/Strassengezwitscher/wiki/Developer-Starter-Guide)
 * [Data models](https://github.com/Strassengezwitscher/Strassengezwitscher/wiki/Data-Models)
+* [Git Workflow](https://github.com/Strassengezwitscher/Strassengezwitscher/wiki/Git-Workflow)
 
 ## Style Guides
 - [Python](https://www.python.org/dev/peps/pep-0008/)

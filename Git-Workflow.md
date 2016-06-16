@@ -18,30 +18,18 @@
 
 1. Feature-Branch pushen
 
-    `git push origin issue-[ISSUE_NUMBER]/[DESCRIPTION_ISSUE]`
+    `git push -u origin issue-[ISSUE_NUMBER]/[DESCRIPTION_ISSUE]`
 
 1. Pull-Request stellen über Github, einem Teammitglied zuweisen und ISSUE_NUMBER in der Beschreibung für Crosslink erwähnen
 
-1. (Feedback zu Pull-Request einarbeiten)
+1. Feedback zu Pull-Request einarbeiten
 
-1. Develop-Branch aktualisieren und in Feature-Branch mergen
+1. Aktuellen Develop-Branch in den Feature-Branch ziehen (via rebase oder merge)
+   - `git merge develop` (nur wenn am Ende gesquashed wird) oder `git rebase develop`
+   - push 
 
-    `git checkout develop`
-
-    `git pull --rebase`
-
-    `git checkout issue-[ISSUE_NUMBER]/[DESCRIPTION_ISSUE]`
-
-    `git merge develop`
-
-1. Commits per Squash auf einen Commit reduzieren. Commit-Message sollte Issue-ID enthalten.
-
-    `git rebase -i [commit_id]`
-
-1. Gesquashten Commit pushen
-
-    `git push origin issue-[ISSUE_NUMBER]/[DESCRIPTION_ISSUE] -f`
-
-1. Über Github-Interface mergen
+1. Über Github-Interface mergen (Assignee)
+   - Wenn Pull Request zu einem Commit zusammengefasst werden soll: **Merge & Squash** verwenden
+   - Ansonsten ein einfaches **Merge** verwenden
 
 

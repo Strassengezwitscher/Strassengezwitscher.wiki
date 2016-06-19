@@ -1,13 +1,15 @@
 **Bold means required**
 
 ## MapObject
-- **name**: String
+- **name**: String (default = unbenannt)
 - **active**: Bool (default = false)
+- **location**: String
 - **locationLong**: Double
 - **locationLat**: Double
 
 ## FacebookPage (inherits from MapObject)
-- **linkToFacebook**: Link
+- **facebook_id**: String
+- notes: String
 - likeStatistics: _FacebookLikeStatistic_ (one FacebookPage has many FacebookLikeStatistics)
 - events: _Event_ (many FacebookPages have many Events)
  
@@ -18,9 +20,9 @@
 ## Event (inherits from MapObject)
 - **date**: Date
 - repetitionCycle: String (default = unbekannter Rhythmus)
-- **organizer**: String
-- **type**: String
-- linkToEvent: Link (default = null)
+- organizer: String
+- type: String
+- url: Link
 - counterEvent: Bool (default = false)
-- **coverage**: Bool
-- (detailPage: Link)
+- coverage: Bool
+- participants: String

@@ -16,6 +16,7 @@ Welcome to the Strassengezwitscher wiki!
   - Currently uses deprecated routing. Read [here](https://angular.io/docs/ts/latest/guide/router.html) about the new routing.
 - [Learn Angular2](http://learnangular2.com)
 - [Angular 2 Cheat Sheet](https://angular.io/docs/ts/latest/guide/cheatsheet.html)
+- [Server Communication](https://angular.io/docs/ts/latest/guide/server-communication.html)
 
 #### Bootstrap
 - [ng-bootstrap](https://github.com/ng-bootstrap/core)

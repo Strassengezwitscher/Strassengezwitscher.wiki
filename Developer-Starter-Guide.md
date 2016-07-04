@@ -97,4 +97,4 @@ For example, we have the following apps:
 - **events**: Handles all events happening in real life
 
 ## Connecting Django and Angular
-It is still necessary to create a page in Django that provides the tag of your Angular component. See `index.html` of the map app in the Django projekt.
+It is still necessary to create a page in Django that provides the tag of your Angular component. See `index.html` of the map app in the Django project.

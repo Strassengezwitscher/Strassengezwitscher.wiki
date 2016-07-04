@@ -1,33 +1,48 @@
 # Workflow
-Install python dependencies.
-```
-pip install -r requirements.txt
+Install python development dependencies.
+```bash
+pip install -r requirements/dev.txt
 ```
 
-Install node denpencies.
-```
+Install node dependencies.
+```bash
 npm install
 ```
 
 Initial compilation of TypeScript and Sass. Also copies static npm files.
-```
+```bash
 gulp build
 ```
 
 Start watcher for recompiling TypeScript and Sass on changes.
-```
+```bash
 gulp watch
 ```
 
 Start django server.
-```
+```bash
 python strassengezwitscher/manage.py runserver
+# or
+cd strassengezwitscher
+python manage.py runserver
 ```
 
 **Work work work**
 
-Lint your new code.
+Test your new code.
+```bash
+# test with your default python version
+pyton strassengezwitscher/manage.py test strassengezwitscher
+# or
+cd strassengezwitscher
+python manage.py test
+
+# test all supported python versions
+tox
 ```
+
+Lint your new code.
+```bash
 gulp lint
 ```
 
@@ -82,4 +97,4 @@ For example, we have the following apps:
 - **events**: Handles all events happening in real life
 
 ## Connecting Django and Angular
-It is still necessary to create a page in Django that provides the tag of your Angular component. See `index.html` of the map app in Django.
+It is still necessary to create a page in Django that provides the tag of your Angular component. See `index.html` of the map app in the Django projekt.

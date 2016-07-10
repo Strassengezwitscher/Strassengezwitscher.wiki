@@ -6,7 +6,7 @@ Welcome to the Strassengezwitscher wiki!
 
 ## Style Guides
 - [Python](https://www.python.org/dev/peps/pep-0008/)
-- [TypeScript](https://github.com/excelmicro/typescript)
+- [TypeScript](https://github.com/palantir/tslint/blob/master/src/configs/recommended.ts)
 
 ## Ressourcen
 

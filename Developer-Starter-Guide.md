@@ -35,7 +35,7 @@ Test your new code.
 ```bash
 ## Test Python code
 # test with your default python version
-pyton strassengezwitscher/manage.py test strassengezwitscher
+python strassengezwitscher/manage.py test strassengezwitscher
 # or
 cd strassengezwitscher
 python manage.py test

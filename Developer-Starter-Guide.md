@@ -33,6 +33,7 @@ python manage.py runserver
 
 Test your new code.
 ```bash
+## Test Python code
 # test with your default python version
 pyton strassengezwitscher/manage.py test strassengezwitscher
 # or
@@ -41,6 +42,14 @@ python manage.py test
 
 # test all supported python versions
 tox
+
+
+## Test Typescript code
+gulp test:typescript
+
+
+## Test End-to-End
+gulp test:e2e
 ```
 
 Lint your new code.

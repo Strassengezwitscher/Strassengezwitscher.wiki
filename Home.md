@@ -13,7 +13,6 @@ Welcome to the Strassengezwitscher wiki!
 ### Angular
 - [5min Quickstart](https://angular.io/docs/ts/latest/quickstart.html)
 - [Tour of Heros](https://angular.io/docs/ts/latest/tutorial/)
-  - Currently uses deprecated routing. Read [here](https://angular.io/docs/ts/latest/guide/router.html) about the new routing.
 - [Learn Angular2](http://learnangular2.com)
 - [Angular 2 Cheat Sheet](https://angular.io/docs/ts/latest/guide/cheatsheet.html)
 - [Server Communication](https://angular.io/docs/ts/latest/guide/server-communication.html)
@@ -29,3 +28,8 @@ Welcome to the Strassengezwitscher wiki!
 ### TypeScript
 - [Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
 - [Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
+### E2E Tests with Casperjs
+- [CasperJS Docs](http://docs.casperjs.org/en/latest/)
+- [Example usage (Django-cms)](https://github.com/divio/django-cms/tree/release/3.3.x/cms/tests/frontend/integration)
+- [Recording tests via resurrectio](https://github.com/ebrehault/resurrectio)

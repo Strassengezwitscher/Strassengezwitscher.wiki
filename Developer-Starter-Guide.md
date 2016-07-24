@@ -48,7 +48,7 @@ tox
 gulp test:typescript
 
 
-## Test End-to-End
+## Test End-to-End ( needs running server on port 8000 )
 gulp test:e2e
 ```
 

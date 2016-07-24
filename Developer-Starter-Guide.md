@@ -1,5 +1,5 @@
 # Workflow
-Install GPG. For macOS you can either use the minimal version provided by Homebrew (`brew install gnupg2`) or use the full-fledged GPG suite from https://gpgtools.org/.
+Install GPG. For macOS you can either use the minimal version provided by Homebrew (`brew install gnupg`) or use the full-fledged GPG suite from https://gpgtools.org/.
 
 Install python development dependencies.
 ```bash

@@ -29,6 +29,10 @@ Welcome to the Strassengezwitscher wiki!
 - [Quick Start](https://www.typescriptlang.org/docs/tutorial.html)
 - [Language Concept Overview](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
+### Angular Testing
+- [Testing Angular 2 applications](http://blog.rangle.io/testing-angular-2-applications/)
+- [Angular 2 unit testing with jasmine](https://medium.com/google-developer-experts/angular-2-unit-testing-with-jasmine-defe20421584#.mhi57zt33)
+
 ### E2E Tests with Casperjs
 - [CasperJS Docs](http://docs.casperjs.org/en/latest/)
 - [Example usage (Django-cms)](https://github.com/divio/django-cms/tree/release/3.3.x/cms/tests/frontend/integration)

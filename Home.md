@@ -17,12 +17,9 @@ Welcome to the Strassengezwitscher wiki!
 - [Angular 2 Cheat Sheet](https://angular.io/docs/ts/latest/guide/cheatsheet.html)
 - [Server Communication](https://angular.io/docs/ts/latest/guide/server-communication.html)
 
-#### Bootstrap
-- [ng-bootstrap](https://github.com/ng-bootstrap/core)
-
-##### Outdated (since we use Angular2)
-- [Combine bootstrap and angular](https://scotch.io/tutorials/how-to-correctly-use-bootstrapjs-and-angularjs-together)
-- [angular-ui](https://github.com/angular-ui/bootstrap)
+#### Material Design
+- [Angular/Materal2](https://github.com/angular/material2)
+- [ng2-material](https://github.com/justindujardin/ng2-material) (nur benutzen, falls wirklich notwendig)
 
 
 ### TypeScript

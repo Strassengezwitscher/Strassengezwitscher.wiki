@@ -65,7 +65,11 @@ These are the most important files and directories:
 Strassengezwitscher
 ├── frontend    // directory for Angular2.
 │   ├── main.ts    // main file of Angular2 that is loaded. Include your apps here.
-│   └── <...component.(ts|html)>   // controller and templates of Angular2 components.
+│   └── app
+│        └── <app.component.(ts|html)>   // controller and templates of Angular2 main app component.
+│        └── component   // directory for each component
+│               └── <....component.(ts|html)>   // controller and templates of Angular2 main app component.
+│               └── <index.ts>   // used as a barrel to rollup exports
 ├── gulpfile.js    // define your gulp tasks here.
 ├── package.json    // add your node dependencies here.
 ├── requirements.txt    // add your python dependencies here.

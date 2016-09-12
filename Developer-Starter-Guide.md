@@ -83,13 +83,12 @@ Strassengezwitscher
 # Angular
 We use [Angular2](http://learnangular2.com) and write our code in TypeScript.
 
-## Typings
-With [typings](https://github.com/typings/typings) you can add TypeScript definitions for common JavaScript libraries. They are necessary to make your TypeScript code work with plain JavaScript libraries.
-
-* To search for definitions: `typings search [lib]`
-* To install and save to `typings.json`: `typings install [lib] --save`
-
-The definitions in `typings.json` will be automatically installed after `npm install`.
+## Type definitions for Typescript
+TypeScript definitions for common JavaScript libraries are now managed by npm. Here is an example which installs the definitions for Google Maps:
+```
+npm install @types/googlemaps --save --save-exact
+```
+Afterwards you only need to add them to the `tsconfig.json` file (to `compilerOptions > types`).
 
 ## Templates in Angular2
 In Angular2 you have the option to either use `template` or `templateUrl` the set the template of a component. Since templates tend to become more complex, we prefer the use of `templateUrl`. It's also better to have only one programming language in a file.
@@ -101,7 +100,7 @@ Hence adding a new component, requires an index.ts in its directory, which serve
 Furthermore the new component has to be added in the systemjs.config.js in `appBarrels = [ ..., 'app/newComponent',]` and in the gulp.config.js in the `systemjs_config { packages: {'app/newComponent': { main: 'index.js'}, ...}`
 
 # Django
-We use Django 1.9.
+We use Django 1.10.
 
 ## Don't be afraid of apps
 In order to get a better understanding of Django apps, you should have a look at this [video](https://www.youtube.com/watch?v=A-S0tqpPga4):

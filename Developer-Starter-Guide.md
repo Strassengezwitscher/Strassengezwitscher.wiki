@@ -95,6 +95,11 @@ The definitions in `typings.json` will be automatically installed after `npm ins
 In Angular2 you have the option to either use `template` or `templateUrl` the set the template of a component. Since templates tend to become more complex, we prefer the use of `templateUrl`. It's also better to have only one programming language in a file.
 In order to improve the loading of resources on the client side, the template is automatically embedded in the TypeScript file.
 
+## Barrels in Angular2
+We make use of the [barrel](https://angular.io/docs/ts/latest/guide/style-guide.html#!#04-10) concept for components of our Angular2 application.
+Hence adding a new component, requires an index.ts in its directory, which serves as a barrel.
+Furthermore the new component has to be added in the systemjs.config.js in `appBarrels = [ ..., 'app/newComponent',]` and in the gulp.config.js in the `systemjs_config { packages: {'app/newComponent': { main: 'index.js'}, ...}`
+
 # Django
 We use Django 1.9.
 

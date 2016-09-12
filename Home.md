@@ -16,6 +16,7 @@ Welcome to the Strassengezwitscher wiki!
 - [Learn Angular2](http://learnangular2.com)
 - [Angular 2 Cheat Sheet](https://angular.io/docs/ts/latest/guide/cheatsheet.html)
 - [Server Communication](https://angular.io/docs/ts/latest/guide/server-communication.html)
+- [Style Guide](https://angular.io/styleguide)
 
 #### Material Design
 - [Angular/Materal2](https://github.com/angular/material2)

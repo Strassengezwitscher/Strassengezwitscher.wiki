@@ -1,0 +1,1 @@
+* awesome idea no 1

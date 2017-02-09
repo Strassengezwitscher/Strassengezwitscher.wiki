@@ -9,3 +9,5 @@
 
 * Make platform usable for other organizations
   * Currently the platform is relatively closely coupled to Straßengezwitscher. The idea is to remove this close coupling and make all aspects of the platform configurable to open up opportunities for other organizations
+
+* Facebook like statistics

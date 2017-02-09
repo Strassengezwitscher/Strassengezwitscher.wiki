@@ -15,3 +15,6 @@
 
 * Display improvement for map by better filtering
   * Instead of simple filtering by years, a scrollable timeline at the bottom of the page could help navigate through the time. Additionally, filtered entries could be displayed in tabular form.
+
+* Cross-linking between elements
+  * Main elements of the platform are currently events and facebook-sites. By and by, the platform will reach a huge amount of entries. While there is a deep link between the elements as regards content, only few linkings between e.g. events and facebook-sites are yet visualisable. 

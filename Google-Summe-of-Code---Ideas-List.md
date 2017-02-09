@@ -1,0 +1,6 @@
+- development of a crowdgezwitscher smartphone app
+- analysis and integration of facebook statistics
+- implementation of a scrollable timeline
+- icon clustering
+- better cross-linking between different elements (events, fb-sites...)
+- possibility of exporting entry lists (events, fb-sites...)

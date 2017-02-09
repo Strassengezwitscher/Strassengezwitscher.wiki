@@ -11,3 +11,4 @@
   * Currently the platform is relatively closely coupled to Straßengezwitscher. The idea is to remove this close coupling and make all aspects of the platform configurable to open up opportunities for other organizations
 
 * Facebook like statistics
+  * Right-wing and often xenophobic organizations organize themselves on Facebook. As our platform wants to document these movements it is interesting to monitor the amount of followers of these right-wing organizations. Therefore, we would like to retrieve the amount of followers on a daily basis and show statistics of these to our users. Furthermore, analytics could be run on this data

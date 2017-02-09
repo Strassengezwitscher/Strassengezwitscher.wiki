@@ -5,7 +5,7 @@
   * Journalistic platforms like Straßengezwitscher receive sensitive information. Of course the communication has to be encrypted. When somebody wants to send sensitive information, she can utilize our already-existing contact form. Currently messages are sent over HTTPS from the browser to the server. On the server side asymmetric public/private key encryption is added before the messages are sent out. HTTPS offers encryption, but end2end encryption, applying asymmetric public/private key encryption in the browser, is highly desirable
 
 * Clustering algorithm and display improvement for map
-  * ...
+  * Many objects on the map are close to each other or exactly on the same spot. These objects should be clustered on smaller zoom levels and displayed independently on larger zoom levels. Furthermore, a concept has to be developed to offer the user interaction with these objects independent of the zoom level 
 
 * Make platform usable for other organizations
   * Currently the platform is relatively closely coupled to Straßengezwitscher. The idea is to remove this close coupling and make all aspects of the platform configurable to open up opportunities for other organizations

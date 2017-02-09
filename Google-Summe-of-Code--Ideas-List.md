@@ -12,3 +12,6 @@
 
 * Facebook like statistics
   * Right-wing and often xenophobic organizations organize themselves on Facebook. As our platform wants to document these movements it is interesting to monitor the amount of followers of these right-wing organizations. Therefore, we would like to retrieve the amount of followers on a daily basis and show statistics of these to our users. Furthermore, analytics could be run on this data
+
+* Display improvement for map by better filtering
+  * Instead of simple filtering by years, a scrollable timeline at the bottom of the page could help navigate through the time. Additionally, filtered entries could be displayed in tabular form.
